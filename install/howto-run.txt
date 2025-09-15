@@ -1,0 +1,14 @@
+python3 demo.py
+
+
+
+(tf-env) $ python3 demo.py
+TensorFlow version: 2.16.2
+Num GPUs Available: 1
+2025-09-15 00:28:04.090449: I metal_plugin/src/device/metal_device.cc:1154] Metal device set to: Apple M1 Pro
+2025-09-15 00:28:04.090488: I metal_plugin/src/device/metal_device.cc:296] systemMemory: 32.00 GB
+2025-09-15 00:28:04.090495: I metal_plugin/src/device/metal_device.cc:313] maxCacheSize: 10.67 GB
+2025-09-15 00:28:04.090537: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:305] Could not identify NUMA node of platform GPU ID 0, defaulting to 0. Your kernel may not have been built with NUMA support.
+2025-09-15 00:28:04.090548: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:271] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 0 MB memory) -> physical PluggableDevice (device: 0, name: METAL, pci bus id: <undefined>)
+Result: [[11.]]
+(tf-env) $
