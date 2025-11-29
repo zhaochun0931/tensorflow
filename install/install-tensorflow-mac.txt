@@ -1,6 +1,11 @@
 python3 -m venv tf-env
+
 source tf-env/bin/activate
+
 pip install --upgrade pip setuptools wheel
+
+
+
 
 # Install TensorFlow for macOS
 pip install tensorflow-macos
